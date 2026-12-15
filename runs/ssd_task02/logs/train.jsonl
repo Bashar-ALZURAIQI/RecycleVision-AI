@@ -1,0 +1,112 @@
+{"at": "2026-12-07T14:11:52.513519+00:00", "message": "SSD eğitimi başladı | cihaz=cuda | eğitim=2000 (arka plan 150) | doğrulama=400 | epoch=5 | batch=4 | amp=False"}
+{"at": "2026-12-07T14:11:52.515799+00:00", "message": "Epoch 1/5"}
+{"at": "2026-12-07T14:11:55.699940+00:00", "message": "  eğitim batch 25 | 7.86 batch/s | kayıp 7.4918"}
+{"at": "2026-12-07T14:11:58.102420+00:00", "message": "  eğitim batch 50 | 8.96 batch/s | kayıp 7.7616"}
+{"at": "2026-12-07T14:12:00.025045+00:00", "message": "  eğitim batch 75 | 9.99 batch/s | kayıp 7.4692"}
+{"at": "2026-12-07T14:12:01.991353+00:00", "message": "  eğitim batch 100 | 10.56 batch/s | kayıp 6.5021"}
+{"at": "2026-12-07T14:12:04.092109+00:00", "message": "  eğitim batch 125 | 10.80 batch/s | kayıp 7.2363"}
+{"at": "2026-12-07T14:12:05.989366+00:00", "message": "  eğitim batch 150 | 11.14 batch/s | kayıp 7.8939"}
+{"at": "2026-12-07T14:12:08.291668+00:00", "message": "  eğitim batch 175 | 11.09 batch/s | kayıp 6.9795"}
+{"at": "2026-12-07T14:12:11.670650+00:00", "message": "  eğitim batch 200 | 10.44 batch/s | kayıp 5.8223"}
+{"at": "2026-12-07T14:12:16.715690+00:00", "message": "  eğitim batch 225 | 9.30 batch/s | kayıp 5.8042"}
+{"at": "2026-12-07T14:12:21.048512+00:00", "message": "  eğitim batch 250 | 8.76 batch/s | kayıp 5.9519"}
+{"at": "2026-12-07T14:12:25.749784+00:00", "message": "  eğitim batch 275 | 8.28 batch/s | kayıp 5.5726"}
+{"at": "2026-12-07T14:12:29.759927+00:00", "message": "  eğitim batch 300 | 8.06 batch/s | kayıp 6.9645"}
+{"at": "2026-12-07T14:12:33.960838+00:00", "message": "  eğitim batch 325 | 7.84 batch/s | kayıp 4.5388"}
+{"at": "2026-12-07T14:12:38.685683+00:00", "message": "  eğitim batch 350 | 7.58 batch/s | kayıp 5.3522"}
+{"at": "2026-12-07T14:12:42.983829+00:00", "message": "  eğitim batch 375 | 7.43 batch/s | kayıp 5.0486"}
+{"at": "2026-12-07T14:12:47.078763+00:00", "message": "  eğitim batch 400 | 7.33 batch/s | kayıp 4.9089"}
+{"at": "2026-12-07T14:12:51.200451+00:00", "message": "  eğitim batch 425 | 7.24 batch/s | kayıp 4.8821"}
+{"at": "2026-12-07T14:12:56.337316+00:00", "message": "  eğitim batch 450 | 7.05 batch/s | kayıp 4.7105"}
+{"at": "2026-12-07T14:13:00.601631+00:00", "message": "  eğitim batch 475 | 6.98 batch/s | kayıp 4.2991"}
+{"at": "2026-12-07T14:13:05.626640+00:00", "message": "  eğitim batch 500 | 6.84 batch/s | kayıp 4.6005"}
+{"at": "2026-12-07T14:13:14.518551+00:00", "message": "Epoch 1 tamamlandı | eğitim kaybı 6.0379 | doğrulama kaybı 4.8061 | 38.6 görüntü/s | kalan tahmini 207.2 s"}
+{"at": "2026-12-07T14:13:14.727679+00:00", "message": "Epoch 2/5"}
+{"at": "2026-12-07T14:13:16.926556+00:00", "message": "  eğitim batch 25 | 11.39 batch/s | kayıp 4.6107"}
+{"at": "2026-12-07T14:13:19.192949+00:00", "message": "  eğitim batch 50 | 11.21 batch/s | kayıp 4.6008"}
+{"at": "2026-12-07T14:13:21.567849+00:00", "message": "  eğitim batch 75 | 10.97 batch/s | kayıp 5.4302"}
+{"at": "2026-12-07T14:13:24.135045+00:00", "message": "  eğitim batch 100 | 10.64 batch/s | kayıp 4.5550"}
+{"at": "2026-12-07T14:13:27.901169+00:00", "message": "  eğitim batch 125 | 9.49 batch/s | kayıp 4.0147"}
+{"at": "2026-12-07T14:13:31.771161+00:00", "message": "  eğitim batch 150 | 8.80 batch/s | kayıp 7.1790"}
+{"at": "2026-12-07T14:13:36.162554+00:00", "message": "  eğitim batch 175 | 8.17 batch/s | kayıp 4.2964"}
+{"at": "2026-12-07T14:13:40.615504+00:00", "message": "  eğitim batch 200 | 7.73 batch/s | kayıp 4.6349"}
+{"at": "2026-12-07T14:13:45.395989+00:00", "message": "  eğitim batch 225 | 7.34 batch/s | kayıp 3.6164"}
+{"at": "2026-12-07T14:13:49.315051+00:00", "message": "  eğitim batch 250 | 7.23 batch/s | kayıp 3.9794"}
+{"at": "2026-12-07T14:13:53.183865+00:00", "message": "  eğitim batch 275 | 7.15 batch/s | kayıp 4.9127"}
+{"at": "2026-12-07T14:13:57.721185+00:00", "message": "  eğitim batch 300 | 6.98 batch/s | kayıp 4.7890"}
+{"at": "2026-12-07T14:14:01.960074+00:00", "message": "  eğitim batch 325 | 6.88 batch/s | kayıp 3.9936"}
+{"at": "2026-12-07T14:14:05.640679+00:00", "message": "  eğitim batch 350 | 6.88 batch/s | kayıp 4.2299"}
+{"at": "2026-12-07T14:14:10.994861+00:00", "message": "  eğitim batch 375 | 6.67 batch/s | kayıp 5.4988"}
+{"at": "2026-12-07T14:14:15.863453+00:00", "message": "  eğitim batch 400 | 6.54 batch/s | kayıp 4.1725"}
+{"at": "2026-12-07T14:14:24.758234+00:00", "message": "  eğitim batch 425 | 6.07 batch/s | kayıp 4.3934"}
+{"at": "2026-12-07T14:14:29.879632+00:00", "message": "  eğitim batch 450 | 5.99 batch/s | kayıp 5.1930"}
+{"at": "2026-12-07T14:14:33.716101+00:00", "message": "  eğitim batch 475 | 6.01 batch/s | kayıp 3.6092"}
+{"at": "2026-12-07T14:14:37.739870+00:00", "message": "  eğitim batch 500 | 6.02 batch/s | kayıp 5.7513"}
+{"at": "2026-12-07T14:14:51.624915+00:00", "message": "Epoch 2 tamamlandı | eğitim kaybı 4.6109 | doğrulama kaybı 4.6392 | 36.1 görüntü/s | kalan tahmini 166.3 s"}
+{"at": "2026-12-07T14:14:51.933191+00:00", "message": "Epoch 3/5"}
+{"at": "2026-12-07T14:14:56.628334+00:00", "message": "  eğitim batch 25 | 5.33 batch/s | kayıp 5.0563"}
+{"at": "2026-12-07T14:15:00.383005+00:00", "message": "  eğitim batch 50 | 5.92 batch/s | kayıp 3.9705"}
+{"at": "2026-12-07T14:15:04.568004+00:00", "message": "  eğitim batch 75 | 5.94 batch/s | kayıp 5.9374"}
+{"at": "2026-12-07T14:15:09.140606+00:00", "message": "  eğitim batch 100 | 5.81 batch/s | kayıp 4.5411"}
+{"at": "2026-12-07T14:15:12.973061+00:00", "message": "  eğitim batch 125 | 5.94 batch/s | kayıp 3.3231"}
+{"at": "2026-12-07T14:15:17.339746+00:00", "message": "  eğitim batch 150 | 5.90 batch/s | kayıp 4.5335"}
+{"at": "2026-12-07T14:15:21.582117+00:00", "message": "  eğitim batch 175 | 5.90 batch/s | kayıp 4.5184"}
+{"at": "2026-12-07T14:15:25.651071+00:00", "message": "  eğitim batch 200 | 5.93 batch/s | kayıp 4.6081"}
+{"at": "2026-12-07T14:15:31.056569+00:00", "message": "  eğitim batch 225 | 5.75 batch/s | kayıp 4.0529"}
+{"at": "2026-12-07T14:15:35.129340+00:00", "message": "  eğitim batch 250 | 5.79 batch/s | kayıp 4.2621"}
+{"at": "2026-12-07T14:15:39.437325+00:00", "message": "  eğitim batch 275 | 5.79 batch/s | kayıp 4.9178"}
+{"at": "2026-12-07T14:15:43.967461+00:00", "message": "  eğitim batch 300 | 5.77 batch/s | kayıp 3.3228"}
+{"at": "2026-12-07T14:15:48.487943+00:00", "message": "  eğitim batch 325 | 5.75 batch/s | kayıp 4.8023"}
+{"at": "2026-12-07T14:15:52.707411+00:00", "message": "  eğitim batch 350 | 5.76 batch/s | kayıp 4.0910"}
+{"at": "2026-12-07T14:15:56.552343+00:00", "message": "  eğitim batch 375 | 5.80 batch/s | kayıp 5.7048"}
+{"at": "2026-12-07T14:16:00.636908+00:00", "message": "  eğitim batch 400 | 5.82 batch/s | kayıp 4.7840"}
+{"at": "2026-12-07T14:16:04.749026+00:00", "message": "  eğitim batch 425 | 5.84 batch/s | kayıp 5.3564"}
+{"at": "2026-12-07T14:16:10.299524+00:00", "message": "  eğitim batch 450 | 5.74 batch/s | kayıp 3.5527"}
+{"at": "2026-12-07T14:16:14.188088+00:00", "message": "  eğitim batch 475 | 5.77 batch/s | kayıp 5.0722"}
+{"at": "2026-12-07T14:16:18.861375+00:00", "message": "  eğitim batch 500 | 5.75 batch/s | kayıp 4.3677"}
+{"at": "2026-12-07T14:16:28.265633+00:00", "message": "Epoch 3 tamamlandı | eğitim kaybı 4.3840 | doğrulama kaybı 4.4181 | 35.5 görüntü/s | kalan tahmini 112.6 s"}
+{"at": "2026-12-07T14:16:28.419672+00:00", "message": "Epoch 4/5"}
+{"at": "2026-12-07T14:16:30.650387+00:00", "message": "  eğitim batch 25 | 11.23 batch/s | kayıp 3.5328"}
+{"at": "2026-12-07T14:16:33.078030+00:00", "message": "  eğitim batch 50 | 10.74 batch/s | kayıp 4.7499"}
+{"at": "2026-12-07T14:16:35.208353+00:00", "message": "  eğitim batch 75 | 11.06 batch/s | kayıp 4.3658"}
+{"at": "2026-12-07T14:16:39.170863+00:00", "message": "  eğitim batch 100 | 9.30 batch/s | kayıp 4.5673"}
+{"at": "2026-12-07T14:16:43.735542+00:00", "message": "  eğitim batch 125 | 8.16 batch/s | kayıp 3.6191"}
+{"at": "2026-12-07T14:16:47.831336+00:00", "message": "  eğitim batch 150 | 7.73 batch/s | kayıp 5.1830"}
+{"at": "2026-12-07T14:16:52.199703+00:00", "message": "  eğitim batch 175 | 7.36 batch/s | kayıp 3.8672"}
+{"at": "2026-12-07T14:16:56.199758+00:00", "message": "  eğitim batch 200 | 7.20 batch/s | kayıp 3.8253"}
+{"at": "2026-12-07T14:17:00.766892+00:00", "message": "  eğitim batch 225 | 6.96 batch/s | kayıp 3.3918"}
+{"at": "2026-12-07T14:17:04.832950+00:00", "message": "  eğitim batch 250 | 6.87 batch/s | kayıp 4.3229"}
+{"at": "2026-12-07T14:17:08.535784+00:00", "message": "  eğitim batch 275 | 6.86 batch/s | kayıp 3.8261"}
+{"at": "2026-12-07T14:17:12.503261+00:00", "message": "  eğitim batch 300 | 6.81 batch/s | kayıp 4.1305"}
+{"at": "2026-12-07T14:17:16.174727+00:00", "message": "  eğitim batch 325 | 6.81 batch/s | kayıp 4.1829"}
+{"at": "2026-12-07T14:17:20.100502+00:00", "message": "  eğitim batch 350 | 6.77 batch/s | kayıp 5.3885"}
+{"at": "2026-12-07T14:17:24.151612+00:00", "message": "  eğitim batch 375 | 6.73 batch/s | kayıp 4.9266"}
+{"at": "2026-12-07T14:17:28.099575+00:00", "message": "  eğitim batch 400 | 6.70 batch/s | kayıp 3.9356"}
+{"at": "2026-12-07T14:17:33.942524+00:00", "message": "  eğitim batch 425 | 6.49 batch/s | kayıp 3.2411"}
+{"at": "2026-12-07T14:17:39.655495+00:00", "message": "  eğitim batch 450 | 6.32 batch/s | kayıp 3.3709"}
+{"at": "2026-12-07T14:17:44.605074+00:00", "message": "  eğitim batch 475 | 6.23 batch/s | kayıp 4.7118"}
+{"at": "2026-12-07T14:17:49.763599+00:00", "message": "  eğitim batch 500 | 6.15 batch/s | kayıp 5.2194"}
+{"at": "2026-12-07T14:18:03.751315+00:00", "message": "Epoch 4 tamamlandı | eğitim kaybı 4.2354 | doğrulama kaybı 4.2954 | 36.5 görüntü/s | kalan tahmini 54.7 s"}
+{"at": "2026-12-07T14:18:04.024930+00:00", "message": "Epoch 5/5"}
+{"at": "2026-12-07T14:18:08.431685+00:00", "message": "  eğitim batch 25 | 5.68 batch/s | kayıp 4.6557"}
+{"at": "2026-12-07T14:18:12.285727+00:00", "message": "  eğitim batch 50 | 6.05 batch/s | kayıp 4.8764"}
+{"at": "2026-12-07T14:18:16.533474+00:00", "message": "  eğitim batch 75 | 6.00 batch/s | kayıp 3.8853"}
+{"at": "2026-12-07T14:18:20.564396+00:00", "message": "  eğitim batch 100 | 6.05 batch/s | kayıp 4.7064"}
+{"at": "2026-12-07T14:18:24.099908+00:00", "message": "  eğitim batch 125 | 6.23 batch/s | kayıp 3.8899"}
+{"at": "2026-12-07T14:18:27.942748+00:00", "message": "  eğitim batch 150 | 6.27 batch/s | kayıp 4.3528"}
+{"at": "2026-12-07T14:18:31.902967+00:00", "message": "  eğitim batch 175 | 6.28 batch/s | kayıp 3.5939"}
+{"at": "2026-12-07T14:18:35.918668+00:00", "message": "  eğitim batch 200 | 6.27 batch/s | kayıp 3.1968"}
+{"at": "2026-12-07T14:18:39.931213+00:00", "message": "  eğitim batch 225 | 6.27 batch/s | kayıp 3.8220"}
+{"at": "2026-12-07T14:18:43.723986+00:00", "message": "  eğitim batch 250 | 6.30 batch/s | kayıp 3.4640"}
+{"at": "2026-12-07T14:18:47.884388+00:00", "message": "  eğitim batch 275 | 6.27 batch/s | kayıp 4.5608"}
+{"at": "2026-12-07T14:18:52.072227+00:00", "message": "  eğitim batch 300 | 6.24 batch/s | kayıp 3.8305"}
+{"at": "2026-12-07T14:18:56.581812+00:00", "message": "  eğitim batch 325 | 6.18 batch/s | kayıp 3.3352"}
+{"at": "2026-12-07T14:19:00.770299+00:00", "message": "  eğitim batch 350 | 6.17 batch/s | kayıp 4.5599"}
+{"at": "2026-12-07T14:19:05.756552+00:00", "message": "  eğitim batch 375 | 6.07 batch/s | kayıp 6.3096"}
+{"at": "2026-12-07T14:19:10.119818+00:00", "message": "  eğitim batch 400 | 6.05 batch/s | kayıp 3.3207"}
+{"at": "2026-12-07T14:19:14.500748+00:00", "message": "  eğitim batch 425 | 6.03 batch/s | kayıp 3.9722"}
+{"at": "2026-12-07T14:19:18.242068+00:00", "message": "  eğitim batch 450 | 6.06 batch/s | kayıp 4.6338"}
+{"at": "2026-12-07T14:19:22.207784+00:00", "message": "  eğitim batch 475 | 6.08 batch/s | kayıp 5.6890"}
+{"at": "2026-12-07T14:19:26.436372+00:00", "message": "  eğitim batch 500 | 6.07 batch/s | kayıp 3.3111"}
+{"at": "2026-12-07T14:19:34.640419+00:00", "message": "Epoch 5 tamamlandı | eğitim kaybı 4.1335 | doğrulama kaybı 4.2388 | 37.1 görüntü/s | kalan tahmini 0.0 s"}
+{"at": "2026-12-07T14:19:34.799121+00:00", "message": "Eğitim tamamlandı | en iyi doğrulama kaybı 4.2388 | toplam 462.3 s"}

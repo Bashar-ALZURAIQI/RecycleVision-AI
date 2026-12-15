@@ -1,0 +1,23 @@
+{
+  "benchmark_images": 2500,
+  "benchmark_boxes": 8603,
+  "image_ids_sha256": "4c616a1756c58e5d0c9840ac8e5afef0493f50d04dd45033fb0ba16f3336f981",
+  "evaluation_ids": {
+    "SSD": 100,
+    "YOLO V2.1": 101
+  },
+  "ssd_training": {
+    "images": {
+      "train": 2000,
+      "valid": 400
+    },
+    "epochs": 5,
+    "batch_size": 4,
+    "total_seconds": 462.2766717999998,
+    "best_val_loss": 4.238773144185543,
+    "train_seconds": 406.8002282000002,
+    "val_seconds": 54.34539400000017
+  },
+  "sqlite_integrity": "ok",
+  "foreign_key_violations": 0
+}

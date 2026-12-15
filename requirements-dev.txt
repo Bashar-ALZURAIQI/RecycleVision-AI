@@ -1,0 +1,3 @@
+# Yerel doğrulama testleri için ek bağımlılık.
+-r requirements.txt
+pytest==9.1.1

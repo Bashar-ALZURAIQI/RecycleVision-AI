@@ -1,0 +1,135 @@
+{
+  "settings": {
+    "task": "Fast-Track Task 02",
+    "architecture": "SSDLite320 MobileNetV3 Large",
+    "device": "cuda",
+    "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "seed": 42,
+    "epochs": 5,
+    "batch_size": 4,
+    "optimizer": "SGD",
+    "learning_rate": 0.005,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "amp": false,
+    "grad_clip": 10.0,
+    "warmup_batches": 100,
+    "freeze_backbone": false,
+    "pretrained": true,
+    "horizontal_flip": true,
+    "train_manifest": "runs\\ssd_task02\\manifests\\train_2000_42.json",
+    "val_manifest": "runs\\ssd_task02\\manifests\\valid_400_43.json",
+    "train_images": 2000,
+    "val_images": 400,
+    "started_at": "2026-12-07T14:11:52.512327+00:00",
+    "resumed_from": null
+  },
+  "history": [
+    {
+      "epoch": 0,
+      "train_loss": 6.037920981049538,
+      "train_losses": {
+        "bbox_regression": 1.2552718645334244,
+        "classification": 4.782649116516113
+      },
+      "val_loss": 4.806071776747704,
+      "val_losses": {
+        "bbox_regression": 1.1871710747480393,
+        "classification": 3.618900701999664
+      },
+      "train_batches": 500,
+      "val_batches": 100,
+      "train_seconds": 73.11026279999987,
+      "val_seconds": 8.885873400000037,
+      "median_batch_seconds": 0.10360085000013441,
+      "images_per_second": 38.60972183138276,
+      "elapsed_seconds": 82.00466289999986
+    },
+    {
+      "epoch": 1,
+      "train_loss": 4.610934457778931,
+      "train_losses": {
+        "bbox_regression": 1.1033446979522705,
+        "classification": 3.50758975982666
+      },
+      "val_loss": 4.639206059575081,
+      "val_losses": {
+        "bbox_regression": 1.146344330906868,
+        "classification": 3.492861728668213
+      },
+      "train_batches": 500,
+      "val_batches": 100,
+      "train_seconds": 83.01000750000003,
+      "val_seconds": 13.87988560000008,
+      "median_batch_seconds": 0.11087115000009362,
+      "images_per_second": 36.0779156705475,
+      "elapsed_seconds": 179.11079459999996
+    },
+    {
+      "epoch": 2,
+      "train_loss": 4.383984122008085,
+      "train_losses": {
+        "bbox_regression": 1.0155810463130475,
+        "classification": 3.368403075695038
+      },
+      "val_loss": 4.41809881657362,
+      "val_losses": {
+        "bbox_regression": 1.0507807418704034,
+        "classification": 3.3673180747032165
+      },
+      "train_batches": 500,
+      "val_batches": 100,
+      "train_seconds": 86.92655260000015,
+      "val_seconds": 9.398843700000043,
+      "median_batch_seconds": 0.11256470000000718,
+      "images_per_second": 35.53511891383129,
+      "elapsed_seconds": 275.75172399999997
+    },
+    {
+      "epoch": 3,
+      "train_loss": 4.235377711176873,
+      "train_losses": {
+        "bbox_regression": 0.9539202188253403,
+        "classification": 3.281457492351532
+      },
+      "val_loss": 4.295388667583466,
+      "val_losses": {
+        "bbox_regression": 1.00311537027359,
+        "classification": 3.2922732973098756
+      },
+      "train_batches": 500,
+      "val_batches": 100,
+      "train_seconds": 81.34321900000009,
+      "val_seconds": 13.98112970000011,
+      "median_batch_seconds": 0.10946054999999433,
+      "images_per_second": 36.54284580152582,
+      "elapsed_seconds": 371.23714529999984
+    },
+    {
+      "epoch": 4,
+      "train_loss": 4.133458455473185,
+      "train_losses": {
+        "bbox_regression": 0.9157032796442509,
+        "classification": 3.2177551758289336
+      },
+      "val_loss": 4.238773144185543,
+      "val_losses": {
+        "bbox_regression": 0.9730313763022422,
+        "classification": 3.2657417678833007
+      },
+      "train_batches": 500,
+      "val_batches": 100,
+      "train_seconds": 82.41018630000008,
+      "val_seconds": 8.1996615999999,
+      "median_batch_seconds": 0.10792259999993803,
+      "images_per_second": 37.063599283211275,
+      "elapsed_seconds": 462.12656419999985
+    }
+  ],
+  "best_val_loss": 4.238773144185543,
+  "best_checkpoint": "runs\\ssd_task02\\checkpoints\\best.pt",
+  "last_checkpoint": "runs\\ssd_task02\\checkpoints\\last.pt",
+  "total_seconds": 462.2766717999998,
+  "interrupted": false,
+  "finished_at": "2026-12-07T14:19:34.790293+00:00"
+}

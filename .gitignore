@@ -1,0 +1,62 @@
+# Yerel ortam, önbellek ve geçici dosyalar
+.venv/
+.pip-cache/
+.tmp/
+.runtime/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+Ultralytics/
+.matplotlib/
+.cache/
+*.log
+
+# Veri kümeleri, üretim veritabanı ve yüklemeler
+data/raw/
+data/processed/
+data/benchmarks/
+data/runtime/
+data/uploads/
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.pt
+
+# Yalnızca incelenmiş demo seed veritabanı ve taşınabilir ağırlıklar izinlidir.
+!data/seed/recyclevision_demo.sqlite3
+!runs/detect/waste_v2_yolo26n/weights/best.pt
+!runs/detect/waste_v2_1_yolo26n/weights/best.pt
+!runs/ssd_task02/checkpoints/best.pt
+
+# Sırlar ve özel belgeler
+.streamlit/secrets.toml
+.env
+.env.*
+*.pem
+*.key
+
+# Teslim arşivleri, sunumlar ve korunan proje kopyaları
+delivery/
+teslim_kaynaklari/
+00_TESLIM_BILGILERI/
+01_PROJE_RAPORU/
+02_SUNUM/
+04_BILIMSEL_KANITLAR/
+05_KAYNAKLAR/
+06_DEMO/
+*.zip
+*.7z
+*.rar
+
+# İşletim sistemi ve düzenleyici dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
