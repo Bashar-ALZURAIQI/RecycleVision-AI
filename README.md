@@ -64,6 +64,7 @@ Uygulama varsayılan olarak `http://localhost:8501` adresinde açılır.
 - [Veri kaynakları ayrıntısı](docs/VERI_KAYNAKLARI.md)
 - [Bilimsel sonuçlar ve protokol](docs/BILIMSEL_SONUCLAR.md)
 - [Çevrim içi demo sınırları](docs/DEMO_SINIRLARI.md)
+- [Streamlit Community Cloud dağıtım rehberi](docs/DAGITIM.md)
 
 ## Doğrulama
 
